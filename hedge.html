@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hedging Calculator</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Hedging Risk Calculator</h1>
+
+<input
+id="qty"
+type="number"
+placeholder="Quantity">
+
+<input
+id="currentPrice"
+type="number"
+placeholder="Current Price">
+
+<input
+id="futurePrice"
+type="number"
+placeholder="Expected Future Price">
+
+<button onclick="calculateRisk()">
+Calculate Risk
+</button>
+
+<h2 id="riskResult"></h2>
+
+</div>
+
+</div>
+
+</body>
+</html>
